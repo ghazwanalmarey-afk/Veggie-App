@@ -1,4 +1,6 @@
-package de.syntax_institut.theveggieapp
+package de.syntax_institut.theveggieapp.data
+
+import de.syntax_institut.theveggieapp.data.local.FavoriteMeal
 
 const val PLACEHOLDER_NAME = "Kartoffelsalat"
 const val PLACEHOLDER_URL = "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg"

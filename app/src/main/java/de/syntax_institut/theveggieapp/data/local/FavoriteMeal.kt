@@ -1,4 +1,4 @@
-package de.syntax_institut.theveggieapp
+package de.syntax_institut.theveggieapp.data.local
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

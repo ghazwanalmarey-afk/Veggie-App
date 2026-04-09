@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">TheVeggieApp</string>
+    <string name="meals_count">%1$d Gerichte</string>   <!-- Formatted String -->
+    <string name="nav_veggie">Veggie Gerichte</string>
+    <string name="nav_favorites">Favoriten</string>
+
 </resources>

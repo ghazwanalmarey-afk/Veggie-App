@@ -1,4 +1,4 @@
-package de.syntax_institut.theveggieapp
+package de.syntax_institut.theveggieapp.ui.components
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -20,7 +20,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
+import de.syntax_institut.theveggieapp.data.PLACEHOLDER_VEGGIE_MEALS
+import de.syntax_institut.theveggieapp.data.VeggieMeal
 import de.syntax_institut.theveggieapp.ui.theme.TheVeggieAppTheme
+import de.syntax_institut.theveggieapp.ui.truncate
 
 @Composable
 fun VeggieMealCard(
@@ -43,7 +46,7 @@ fun VeggieMealCard(
             )
             Spacer(Modifier.width(8.dp))
             Text(
-                text = veggieMeal.strMeal,
+                text = veggieMeal.strMeal.truncate(20),
                 fontWeight = FontWeight.Normal,
                 modifier = Modifier
                     .padding(12.dp)

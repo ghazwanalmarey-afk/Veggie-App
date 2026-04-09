@@ -1,4 +1,4 @@
-package de.syntax_institut.theveggieapp
+package de.syntax_institut.theveggieapp.navigation
 
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
@@ -7,6 +7,7 @@ import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import de.syntax_institut.theveggieapp.navigation.NavigationItem
 
 @Composable
 fun BottomNavigationBar(

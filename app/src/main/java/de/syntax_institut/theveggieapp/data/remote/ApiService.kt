@@ -1,4 +1,4 @@
-package de.syntax_institut.theveggieapp
+package de.syntax_institut.theveggieapp.data.remote
 
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
@@ -26,3 +26,4 @@ interface APIService {
 object VeggieMealAPI {
     val retrofitService: APIService by lazy { retrofit.create(APIService::class.java) }
 }
+
